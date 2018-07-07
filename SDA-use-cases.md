@@ -17,13 +17,13 @@
    * title
    * size
    * duration
- * ability to download video from Cloud to Client
+ * ability to download a video from Cloud to Client
    * the client displays alert message if not enough space is available 
    * the client opens the list of video from Cloud (Cloud list) with ability to download one
    * the client displays progress of downloading video -- video is downloading even if the Cloud list is closed
-   * the client displays only downloaded video within the library
+   * the client displays only downloaded videos within the library
  * ability to search for a video -- by title
- * ability to delete video from Client
+ * ability to delete a video from Client
    * [TBD: one by one or all at once] 
 
 ### 3. User should be able to play selected video via player
@@ -46,8 +46,8 @@
  * ability to log in to a different account
    * [TBD: warning message that video content will be deleted]
  * phone memory status
- * ability to read about information
- * [TBD: ability to read the device info]
+ * [TBD: ability to read about]
+ * [TBD: ability to read Device info]
  * [TBD: ability to see diagnostic screen]
 
 ## Case 2: Client is connected to Device
@@ -58,11 +58,11 @@
 
 ### 1. User should be able to see the library 
  * if no video are available Client displays associated info text
- * Client displays the following video:
+ * Client displays the following videos:
    * downloaded to Client only (1)
    * stored on Device only (2)
    * both (3)
- * Client displays available video via the list with:
+ * Client displays available videos via the list with:
    * preview video image
    * title
    * size
@@ -99,7 +99,7 @@
 ### 3. User should be able to work with Device 
  * in this case Device status is connected -- name of Device is displayed
  * Client displays created playlists -- each playlist includes:
-   * default image
+   * default image  
    * title
    * amount of included files/video
    * total duration
@@ -110,11 +110,42 @@
    * [TBD: duplicate playlist --  title is the same?]
    * delete playlist
    * close menu
- * Client allows to view the selected playlist
- * Client allows the following actions for the selected playlist
- * Client allows to play all playlists from the list -- the top one is played by default
- * Client allows to play next/previous playlist in case one is playing
- * Client allows to create a new playlist
+ * Client allows to play all playlists one by one via special controls at the list bottom
+   * the top one is played by default
+ * Client allows to play next/previous playlist in case one is playing via the controls
+ * Client allows to play selected playlist by control associated with the playlist -- tap om image
+   * [TBD: stop?]
+   * Client marks the playlist as playing 
+ * Client allows to create a new playlist 
+   * allows to enter title of the playlist
+   * displays number of added videos
+   * displays total duration 
+   * allows to save the playlist or cancel 
+   * allows to add videos from the library
+ * in case adding videos to the playlist, Client opens the library list where
+   * video that are stored on phone only are marked 
+   * ability to add video -- progress when adding 
+   * search
+   * ability to add selected video
+   * ability to cancel the action and close associated screen
+ * when video is added to the playlist, Client displays 
+   * menu associated with a video -- delete, duplicate, repeat
+   * the mark in case the video is on phone only
+   * number of repetition and total duration (if it was added)
+ * in case saving the playlist with a video from phone only, Client displays uploading progress
+ * Client allows to open created playlist with the following options
+   * title 
+   * number of added videos and total duration 
+   * [TBD: bottom controls?]
+   * menu for video -- delete, duplicate, repeat
+   * number of repetition and total duration (if it was added)
+   * ability to add video -- see above about adding video to the playlist
+   * ability to edit
+   * ability to go back to the playlist
+ * in case editing of a playlist, Client allows
+   * [TBD: duplicate of menu that associated with each video?]
+   * apply changes
+   * discard changes -- confirmation message 
 
 ### 4. User should be able to see available settings
  * Device status -- is not connected
@@ -123,6 +154,6 @@
  * ability to log in to a different account
    * [TBD: warning message that video content will be deleted]
  * phone memory status
- * ability to read about information
- * [TBD: ability to read the device info]
+ * [TBD: ability to read information about ???]
+ * [TBD: ability to read Device info]
  * [TBD: ability to see diagnostic screen]  
