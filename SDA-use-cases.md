@@ -1,7 +1,3 @@
-* Client = SDA
-* Device = Hypervsn device that is associated with User account
-* Cloud = Platform app
-
 ## Case 1: Client is connected to internet
 ### Preconditions:
 * User account is created
