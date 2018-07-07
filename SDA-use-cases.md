@@ -52,11 +52,12 @@
  * no ability to read Device info 
  * no ability to see diagnostic screen
 
-## Case 2: Client is connected to Device
+## Case 2: Client is connected to Device 
 ### Preconditions:
 * User account is created
 * User set a password
 * User is logged in to Client
+* Device is activated -- see Case 4 for alt flow
 
 ### 1. User should be able to see the library 
  * if no video are available Client displays associated info text
@@ -160,4 +161,32 @@
  * [TBD: ability to see diagnostic screen]  
 
 
-Additional cases: if User change password within Platform --  Client should be log out
+## Additional cases: 
+### Case 3: User change the password via Platform
+ * in this case if User is logged in to the app, Client should log out User
+   * redirect User to the log in
+
+### Case 4: Client is connected to Device (but is not activated)
+### Preconditions:
+* User account is created
+* User set a password
+* User is logged in to Client
+* Device is not activated
+
+*see Case 1 -- #2, #3, #4, #5 are true
+* for #2 -- Client informs User that Device should be activated 
+  * [TBD: guide?]  
+
+### Case 5:  Client is connected to a device that are not associated with the User account
+### Preconditions:
+* User account is created
+* User set a password
+* User is logged in to Client
+
+*see Case 1 -- #2, #3, #4, #5 are true
+* for #2 -- Client informs User that there is no permission to work with this device
+
+ 
+
+
+ 
