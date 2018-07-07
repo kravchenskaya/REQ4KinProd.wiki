@@ -1,3 +1,9 @@
+# Functional requirements: 
+
+* Client = SDA
+* Device = Hypervsn device that is associated with User account
+* Cloud = Platform app
+
 ## Case 1: Client is connected to internet
 ### Preconditions:
 * User account is created
@@ -167,7 +173,7 @@
    * redirect User to the log in
 
 ### Case 4: Client is connected to Device (but is not activated)
-### Preconditions:
+**Preconditions:**
 * User account is created
 * User set a password
 * User is logged in to Client
@@ -178,7 +184,7 @@
   * [TBD: guide?]  
 
 ### Case 5:  Client is connected to a device that are not associated with the User account
-### Preconditions:
+**Preconditions:**
 * User account is created
 * User set a password
 * User is logged in to Client
@@ -188,5 +194,5 @@
 
  
 
-
+# Rules and constraints: 
  
