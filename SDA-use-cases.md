@@ -17,6 +17,7 @@
    * title
    * size
    * duration
+   * [TBD: sorting]
  * ability to download a video from Cloud to Client
    * the client displays alert message if not enough space is available 
    * the client opens the list of video from Cloud (Cloud list) with ability to download one
@@ -24,7 +25,8 @@
    * the client displays only downloaded videos within the library
  * ability to search for a video -- by title
  * ability to delete a video from Client
-   * [TBD: one by one or all at once] 
+   * one by one or all at once
+ * [TBD: filters]
 
 ### 3. User should be able to play selected video via player
  * Client opens screen with player when a video is selected
@@ -43,12 +45,12 @@
  * Device status -- is not connected
  * ability to log out
    * confirmation message
- * ability to log in to a different account
+ * [TBD: ability to log in to a different account]
    * [TBD: warning message that video content will be deleted]
  * phone memory status
- * [TBD: ability to read about]
- * [TBD: ability to read Device info]
- * [TBD: ability to see diagnostic screen]
+ * ability to read about Client app
+ * no ability to read Device info 
+ * no ability to see diagnostic screen
 
 ## Case 2: Client is connected to Device
 ### Preconditions:
@@ -59,7 +61,7 @@
 ### 1. User should be able to see the library 
  * if no video are available Client displays associated info text
  * Client displays the following videos:
-   * downloaded to Client only (1)
+   * downloaded to phone only (1)
    * stored on Device only (2)
    * both (3)
  * Client displays available videos via the list with:
@@ -76,18 +78,17 @@
    * see #2 from the Case 1
  * ability to search for a video -- by title
  * ability to delete video from Client
-   * [TBD: one by one or all at once] 
+   * one by one or all at once
 
 ### 2. User should be able to play selected video via player
- * if video in status (2) is selected, Device plays the video
-   * [TBD: what Client is display?] 
-   * [TBD: stop?]
+ * if video in status (2) is selected, Device plays the video 
+   * plays until video end/other video is started
    * no next video is playing in case the video is finished to play by Device
  * if video in status (1)/(3) is selected, Client opens screen with player
    * video is playing
  * if video in status (3) is selected , Client allows to play it in two ways:
    * via the player only 
-   * [TBD: via the player and via Device -- how works arrows and stop btn in this case?]  
+   * [TBD: via the player and via Device -- are how works arrows and stop btn in this case?]  
  * the player includes:
    * ability to play/stop selected video
    * ability to play next/previous video (do not close the player)
@@ -157,3 +158,6 @@
  * [TBD: ability to read information about ???]
  * [TBD: ability to read Device info]
  * [TBD: ability to see diagnostic screen]  
+
+
+Additional cases: if User change password within Platform --  Client should be log out
