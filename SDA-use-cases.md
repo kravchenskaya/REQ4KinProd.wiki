@@ -19,15 +19,17 @@
    * title
    * size
    * duration
+   * icon -- indicates that a video on phone
    * [TBD: sorting]
  * ability to download a video from Cloud to Client
-   * the client displays alert message if not enough space is available 
-   * the client opens the list of video from Cloud (Cloud list) with ability to download one
-   * the client displays progress of downloading video -- video is downloading even if the Cloud list is closed
-   * the client displays only downloaded videos within the library
+   * Client displays alert message if not enough space is available 
+   * Client opens the list of video from Cloud (Cloud list) with ability to download one -- is marked by associated icon
+   * Client displays progress of downloading video -- video is downloading even if the Cloud list is closed
+   * Client displays only downloaded videos within the library -- is marked by associated icon
  * ability to search for a video -- by title
+   * Client allows to hide/show the search
  * ability to delete a video from Client
-   * one by one or all at once
+   * one by one or all at once  
  * [TBD: filters]
 
 ### 3. User should be able to play selected video via player
