@@ -7,8 +7,10 @@
  * log in to the account via available credentials
    * Client displays validation error if provided credentials are incorrect
    * Client redirect User to Library tab (default) in case provided credentials are correct   
- * reset password -- the system resend to User's email the link that allows to set a new password 
- * read instructions in case no credentials (no account) -- Client displays info text 
+ * reset password -- Client opens User default browser 
+   * User is able to provide email
+   * the system send to User the link that allows to set a new password 
+ * read instructions in case no credentials (no account) -- Client displays a screen with info text
 
 ### 2. User should be able to see the library 
  * if no video are available Client displays associated info text
