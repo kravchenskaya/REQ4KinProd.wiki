@@ -84,11 +84,11 @@
  * Client allows to play a video via the player within opened playlist -- see above about the player  
 
 
-### 5. User should be able to see Device status 
+### 5. User should be able to see Device status -- Hypervsn tab
  * in this case Device status is not connected 
  * Client displays info text how to connect Device
 
-### 6. User should be able to see available settings
+### 6. User should be able to see available settings -- Settings icon
  * ability to log out
    * confirmation message
  * [TBD: ability to log in to a different account]
@@ -104,8 +104,9 @@
 * User set a password
 * User is logged in to Client
 * Device is activated -- see Case 4 for alt flow
+* Client opens Hypervsn tab when User is back to the app
 
-### 1. User should be able to see the library 
+### 1. User should be able to see the library -- Library tab
  * if no video are available Client displays associated info text
  * Client displays the following videos:
    * downloaded to phone only (1)
