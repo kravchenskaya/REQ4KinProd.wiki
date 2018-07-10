@@ -12,7 +12,7 @@
    * the system send to User the link that allows to set a new password 
  * read instructions in case no credentials (no account) -- Client displays a screen with info text
 
-### 2. User should be able to see the library 
+### 2. User should be able to see the library -- **Library tab**
  * if no video are available Client displays associated info text
  * Client displays downloaded video via the list with:
    * preview video image
@@ -29,24 +29,66 @@
  * ability to search for a video -- by title
    * Client allows to hide/show the search
  * ability to delete a video from Client
-   * one by one or all at once  
+   * one by one (swipe) or all at once (edit mode) 
  * [TBD: filters]
 
-### 3. User should be able to play selected video via player
+### 3. User should be able to play selected video via player -- **Library tab**
  * Client opens screen with player when a video is selected
-   * video is playing
  * the player includes:
    * ability to play/stop selected video
    * ability to play next/previous video (do not close the player)
    * ability to see the progress with the video duration
    * ability to be closed 
 
-### 4. User should be able to work with Device 
+### 4. User should be able to create playlists -- **Playlists tab**
+ * [TBD: Client indicates that Device is not connected? by text on top?] 
+ * Client displays created playlists -- each playlist includes:
+   * default image -- indicates that a playlist on phone only 
+   * title
+   * amount of included files/video
+   * total duration
+   * menu 
+ * Client allows the following actions with a playlist (via menu):
+   * [TBD: edit title]
+   * [TBD: add video]
+   * [TBD: duplicate playlist --  title is the same?]
+   * delete playlist
+   * close menu
+ * Client allows to create a new playlist 
+   * allows to enter title of the playlist
+   * displays number of added videos
+   * displays total duration 
+   * allows to save the playlist or cancel 
+   * allows to add videos from the library
+ * in case adding videos to the playlist, Client opens list of available video where
+   * here available video is video from phone 
+   * ability to add video -- progress when adding 
+   * search within the video list
+   * ability to cancel the action and close associated screen
+ * when video is added to the playlist, Client displays 
+   * menu associated with a video -- delete, duplicate, repeat
+   * number of repetition and total duration (if it was added)
+ * Client allows to open created playlist with the following options
+   * title 
+   * number of added videos and total duration 
+   * [TBD: bottom controls?]
+   * menu for video -- delete, duplicate, repeat
+   * number of repetition and total duration (if it was added)
+   * ability to add video -- see above about adding video to the playlist
+   * ability to edit
+   * ability to go back to the playlist
+ * in case editing of a playlist, Client allows
+   * [TBD: duplicate of menu that associated with each video?]
+   * apply changes
+   * discard changes -- confirmation message
+ * Client allows to play a video via the player within opened playlist -- see above about the player  
+
+
+### 5. User should be able to see Device status 
  * in this case Device status is not connected 
  * Client displays info text how to connect Device
 
-### 5. User should be able to see available settings
- * Device status -- is not connected
+### 6. User should be able to see available settings
  * ability to log out
    * confirmation message
  * [TBD: ability to log in to a different account]
