@@ -33,11 +33,11 @@
  * [TBD: filters]
 
 ### 3. User should be able to play selected video via player -- **Library tab**
- * Client opens screen with player when a video is selected
- * the player includes:
+ * Client opens player when a video is selected
+ * player includes:
    * ability to play/stop selected video
-   * ability to play next/previous video (do not close the player)
-   * ability to see the progress with the video duration
+   * ability to play next/previous video (do not close player)
+   * ability to see video progress and duration
    * ability to be closed 
 
 ### 4. User should be able to create playlists -- **Playlists tab**
@@ -81,14 +81,13 @@
    * [TBD: duplicate of menu that associated with each video?]
    * apply changes
    * discard changes -- confirmation message
- * Client allows to play a video via the player within opened playlist -- see above about the player  
-
+ * Client allows to play a video via the player within opened playlist -- _see #3 about the player _ 
 
 ### 5. User should be able to see Device status -- Hypervsn tab
  * in this case Device status is not connected 
  * Client displays info text how to connect Device
 
-### 6. User should be able to see available settings -- Settings icon
+### 6. User should be able to work with app and Device settings -- Settings icon
  * ability to log out
    * confirmation message
  * [TBD: ability to log in to a different account]
@@ -103,7 +102,7 @@
 * User account is created
 * User set a password
 * User is logged in to Client
-* Device is activated -- see Case 4 for alt flow
+* Device is activated -- _see Case 4 for alt flow_
 * Client opens Hypervsn tab when User is back to the app
 
 ### 1. User should be able to see the library -- Library tab
@@ -123,27 +122,41 @@
    * Client displays progress of video uploading 
  * ability to download video from Cloud to Client
    * in this case Client displays alert message  -- no internet connection
-   * see #2 from the Case 1
+   * _see #2 from the Case 1_
  * ability to search for a video -- by title
- * ability to delete video from Client
-   * one by one or all at once
+   * Client allows to hide/show the search
+ * ability to delete a video from Client
+   * one by one (swipe) or all at once (edit mode) 
+ * [TBD: filters]
 
-### 2. User should be able to play selected video via player
- * if video in status (2) is selected, Device plays the video 
-   * plays until video end/other video is started
-   * no next video is playing in case the video is finished to play by Device
- * if video in status (1)/(3) is selected, Client opens screen with player
-   * video is playing
- * if video in status (3) is selected , Client allows to play it in two ways:
-   * via the player only 
-   * [TBD: via the player and via Device -- are how works arrows and stop btn in this case?]  
- * the player includes:
+### 2. User should be able to play selected video via player or Device  -- Library tab/player
+ * Client opens player for any video status 
+ * Client allows via player the following actions:
    * ability to play/stop selected video
-   * ability to play next/previous video (do not close the player)
-   * [TBD: from the list?]
-   * ability to see the progress with the video duration
+   * ability to play next/previous video depending on status (do not close player)
+   * ability to see video progress and duration
    * ability to be closed 
-   * ability to choose where the video should be played -- player only, player and Device
+   * info text that video is playing on Device for associated case
+   * ability to upload selected video on Device for associated case
+   * ability to upload and play selected video on Device for associated case
+   * ability to chose where to play video -- player or Device
+ * if video in status (1) is selected:
+   * player plays the video
+   * ability to choose where to play video is disabled -- phone only is indicated 
+   * next/previous controls allow to navigate only within video in status (1)&(3)
+   * Client allows to upload video on Device
+   * Client allows to upload and play on Device -- enable selection and indicate this state
+ * if video in status (2) is selected:
+   * Device plays the video
+   * ability to choose where to play video is disabled -- Device only is indicated 
+   * player allows to control video playing on Device
+   * next/previous controls allow to navigate only within video in status (2)&(3)
+   * video is played on repeat by default  
+ * if video in status (3) is selected:
+   * ability to choose where to play video is enabled
+   * if Device is indicated, Device plays the video -- _see (2)_
+   * if Device is NOT indicated, player plays the video -- _see (1)_
+   * next/previous controls allow to navigate within video any status 
 
 ### 3. User should be able to work with Device 
  * in this case Device status is connected -- name of Device is displayed
@@ -196,16 +209,7 @@
    * apply changes
    * discard changes -- confirmation message 
 
-### 4. User should be able to see available settings
- * Device status -- is not connected
- * ability to log out
-   * confirmation message
- * ability to log in to a different account
-   * [TBD: warning message that video content will be deleted]
- * phone memory status
- * [TBD: ability to read information about ???]
- * [TBD: ability to read Device info]
- * [TBD: ability to see diagnostic screen]  
+
 
 
 ## Additional cases: 
