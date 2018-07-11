@@ -40,8 +40,7 @@
    * ability to see video progress and duration
    * ability to be closed 
 
-### 4. User should be able to create playlists -- **Playlists tab**
- * [TBD: Client indicates that Device is not connected? by text on top?] 
+### 4. User should be able to work with playlists -- **Playlists tab**
  * Client displays created playlists -- each playlist includes:
    * default image -- indicates that a playlist on phone only 
    * title
@@ -158,24 +157,21 @@
    * if Device is NOT indicated, player plays the video -- _see (1)_
    * next/previous controls allow to navigate within video any status 
 
-### 3. User should be able to work with Device 
- * in this case Device status is connected -- name of Device is displayed
+### 3. User should be able to work with playlists -- Playlists tab
+ * in this case Device status is connected 
  * Client displays created playlists -- each playlist includes:
-   * default image  
+   * default image -- indicates if a playlist is uploaded on Device or is on phone only 
    * title
    * amount of included files/video
    * total duration
    * menu
- * Client allows the following actions with a playlist (via menu):
-   * [TBD: edit title]
-   * [TBD: add video]
-   * [TBD: duplicate playlist --  title is the same?]
+* Client allows to upload a playlist from phone memory to Device -- progress is displayed
+* Client allows the following actions with a playlist (via menu):
+   * edit title
+   * duplicate playlist
    * delete playlist
    * close menu
- * Client allows to play all playlists one by one via special controls at the list bottom
-   * the top one is played by default
- * Client allows to play next/previous playlist in case one is playing via the controls
- * Client allows to play selected playlist by control associated with the playlist -- tap om image
+ * Client allows to play/stop selected playlist by control associated with the playlist -- tap on image
    * [TBD: stop?]
    * Client marks the playlist as playing 
  * Client allows to create a new playlist 
