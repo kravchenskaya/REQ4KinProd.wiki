@@ -12,7 +12,7 @@
    * the system send to User the link that allows to set a new password 
  * read instructions in case no credentials (no account) -- Client displays a screen with info text
 
-### 2. User should be able to see the library -- **Library tab**
+### 2. User should be able to collect video library -- **Library tab**
  * if no video are available Client displays associated info text
  * Client displays downloaded video via the list with:
    * preview video image
@@ -41,7 +41,7 @@
    * ability to be closed 
 
 ### 4. User should be able to work with playlists -- **Playlists tab**
- * Client displays created playlists -- each playlist includes:
+ * Client displays created offline playlists -- each playlist includes:
    * default image -- indicates that a playlist on phone only 
    * title
    * amount of included files/video
@@ -66,12 +66,12 @@
  * when video is added to the playlist, Client displays 
    * menu associated with a video -- delete, duplicate, repeat
    * number of repetition and total duration (if it was added)
- * Client allows to open created playlist with the following options
+ * open playlist includes: 
    * title 
    * number of added videos and total duration 
-   * [TBD: bottom controls?]
    * menu for video -- delete, duplicate, repeat
    * number of repetition and total duration (if it was added)
+   * video that is on phone only is marked 
    * ability to add video -- _see above about adding video to the playlist_
    * ability to edit
    * ability to go back to the playlist
@@ -86,10 +86,10 @@
  * Client displays info text how to connect Device
 
 ### 6. User should be able to work with app and Device settings -- Settings icon
- * ability to log out
+ * Client allows to log out
    * confirmation message
- * phone memory status
- * ability to read about the app
+ * Client allows to check phone memory status
+ * Client allows to read about the app
 
 ## Case 2: Client is connected to Device 
 ### Preconditions:
@@ -154,14 +154,15 @@
 
 ### 3. User should be able to work with playlists -- Playlists tab
  * in this case Device status is connected 
- * Client displays created playlists -- each playlist includes:
-   * default image -- indicates if a playlist is uploaded on Device or is on phone only 
+ * Client displays the list of created playlists -- each playlist includes:
+   * playlists that are on phone only are listed first -- offline playlists
+   * default image -- indicates if a playlist is uploaded on Device or not 
    * title
    * amount of included files/video
    * total duration
    * menu
-* Client allows to upload a playlist from phone memory to Device -- progress is displayed
-* Client allows the following actions with a playlist (via menu):
+* Client allows to upload offline playlist to Device -- progress is displayed
+* Client allows the following actions with a playlist in the list (via menu):
    * edit title
    * duplicate playlist
    * delete playlist
@@ -184,22 +185,35 @@
    * menu associated with a video -- delete, duplicate, repeat
    * the mark in case the video is on phone only
    * number of repetition and total duration (if it was added)
- * in case saving the playlist with a video from phone only, Client displays uploading progress
- * Client allows to open created playlist with the following options
+ * in case saving the playlist with a video from phone only, Client displays uploading progress 
+ * created playlist includes:
    * title 
    * number of added videos and total duration 
-   * [TBD: bottom controls?]
    * menu for video -- delete, duplicate, repeat
    * number of repetition and total duration (if it was added)
-   * ability to add video -- see above about adding video to the playlist
+   * video that is on phone only is marked -- for offline playlist
+   * ability to add video -- _see above about adding video to the playlist_
    * ability to edit
    * ability to go back to the playlist
- * in case editing of a playlist, Client allows
-   * [TBD: duplicate of menu that associated with each video?]
+ * for a playlist in edit mode, Client allows
+   * change the order of listed video
    * apply changes
    * discard changes -- confirmation message 
+* if a video from Device only is added to offline playlist, Client upload the playlist to Device
+  * confirmation message
 
+### 5. User should be able to see Device status -- Hypervsn tab
+ * in this case Device status is connected -- serial number of Device
+ * Client allows to read info about Device
+ * Client allows to check Device memory status
+ * Client allows to set Device
+   * Client opens Device diagnostic screen -- Device Admin service
 
+### 6. User should be able to work with available settings -- Settings icon
+ * Client allows to log out
+   * confirmation message
+ * Client allows to check phone memory status
+ * Client allows to read about the app
 
 
 ## Additional cases: 
