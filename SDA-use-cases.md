@@ -48,9 +48,8 @@
    * total duration
    * menu 
  * Client allows the following actions with a playlist (via menu):
-   * [TBD: edit title]
-   * [TBD: add video]
-   * [TBD: duplicate playlist --  title is the same?]
+   * edit title
+   * duplicate playlist
    * delete playlist
    * close menu
  * Client allows to create a new playlist 
@@ -73,7 +72,7 @@
    * [TBD: bottom controls?]
    * menu for video -- delete, duplicate, repeat
    * number of repetition and total duration (if it was added)
-   * ability to add video -- see above about adding video to the playlist
+   * ability to add video -- _see above about adding video to the playlist_
    * ability to edit
    * ability to go back to the playlist
  * in case editing of a playlist, Client allows
@@ -89,12 +88,8 @@
 ### 6. User should be able to work with app and Device settings -- Settings icon
  * ability to log out
    * confirmation message
- * [TBD: ability to log in to a different account]
-   * [TBD: warning message that video content will be deleted]
  * phone memory status
- * ability to read about Client app
- * no ability to read Device info 
- * no ability to see diagnostic screen
+ * ability to read about the app
 
 ## Case 2: Client is connected to Device 
 ### Preconditions:
@@ -172,8 +167,7 @@
    * delete playlist
    * close menu
  * Client allows to play/stop selected playlist by control associated with the playlist -- tap on image
-   * [TBD: stop?]
-   * Client marks the playlist as playing 
+   * Client indicates if the playlist is playing 
  * Client allows to create a new playlist 
    * allows to enter title of the playlist
    * displays number of added videos
