@@ -207,12 +207,13 @@
  * Client allows to read info about Device
  * Client allows to check Device memory status
  * Client allows to set Device
-   * Client opens Device diagnostic screen -- Device Admin service
+   * Client opens Device diagnostic screen -- Device Admin service in web view
 
 ### 6. User should be able to work with available settings -- Settings icon
  * Client allows to log out
    * confirmation message
  * Client allows to check phone memory status
+ * Client allows to check external memory card if exists
  * Client allows to read about the app
 
 
@@ -229,8 +230,7 @@
 * Device is not activated
 
 * see Case 1 -- #2, #3, #4, #5 are true
-* for #2 -- Client informs User that Device should be activated 
-  * [TBD: guide?]  
+* for #2 -- Client informs User that Device should be activated  
 
 ### Case 5:  Client is connected to a device that are not associated with the User account
 **Preconditions:**
