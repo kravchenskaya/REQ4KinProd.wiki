@@ -1,6 +1,6 @@
 **Description:** On/Off feature allows User to switch on/off selected devices. Additionally User should be able to set a schedule for this action.
 
-**Important condition:** the feature can be implemented only for [Meta Device](https://github.com/kravchenskaya/REQ4KinProd/wiki/Meta-Device--philosophy-v.01). Therefore User can control only devices that are connected to the box as currently Meta Device can be controlled only by the box. 
+**Important condition:** the feature can be implemented only for [Meta Device](https://github.com/kravchenskaya/REQ4KinProd/wiki/Meta-Device--philosophy-v.01). Therefore User can control only devices that are connected to [the box](https://github.com/kravchenskaya/REQ4KinProd/wiki/Meta-Device--philosophy-v.01) as currently Meta Device can be controlled only by the box. 
 
 ### Use Case:
 * User is logged in to Platform
@@ -19,3 +19,5 @@ In case the box is turn off/on, the box should still follow the schedule
 
 2. Schedule is disable
 In case the box is turn off/on, the box should NOT follow the schedule.
+
+## UI: 
