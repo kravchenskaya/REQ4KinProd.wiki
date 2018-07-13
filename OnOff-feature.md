@@ -9,10 +9,13 @@
 * User select the box -->
   * Platform should allow User to switch On/Off selected box
   * Platform should allow User enable/disable the box schedule -- if any is created
-  * Platform 
+  * Platform should allow to set a schedule when the box should be on -- via the calendar
 
 
 Could be the following cases:
 
-1. Schedule is enable
+1. Schedule is enabled by User
+In case the box is turn off/on, the box should still follow the schedule
+
 2. Schedule is disable
+In case the box is turn off/on, the box should NOT follow the schedule.
