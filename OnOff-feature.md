@@ -1,6 +1,6 @@
 **Description:** On/Off feature allows User to switch on/off selected devices. Additionally User should be able to set a schedule for this action.
 
-**Important condition:** the feature can be implemented only to the box. Therefore User can control only devices that are connected to the box.
+**Important condition:** the feature can be implemented only for the box. Therefore User can control only devices that are connected to the box.
 
 Use Case:
 * User is logged in to Platform
