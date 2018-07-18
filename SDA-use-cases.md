@@ -76,7 +76,6 @@
    * ability to edit
    * ability to go back to the playlist
  * in case editing of a playlist, Client allows
-   * [TBD: duplicate of menu that associated with each video?]
    * apply changes
    * discard changes -- confirmation message
  * Client allows to play a video via the player within opened playlist -- _see #3 about the player _ 
@@ -96,7 +95,7 @@
 * User account is created
 * User set a password
 * User is logged in to Client
-* Device is activated -- _see Case 4 for alt flow_
+* Device is activated -- _see Case 5 for alt flow_
 * Client opens Hypervsn tab when User is back to the app
 
 ### 1. User should be able to see the library -- Library tab
@@ -122,6 +121,7 @@
  * ability to delete a video from Client
    * one by one (swipe) or all at once (edit mode) 
  * [TBD: filters]
+ * in case User tries to add video from Cloud, Client warns User that no internet connection to perform the action 
 
 ### 2. User should be able to play selected video via player or Device  -- Library tab/player
  * Client opens player for any video status 
@@ -199,7 +199,7 @@
    * change the order of listed video
    * apply changes
    * discard changes -- confirmation message 
-* if a video from Device only is added to offline playlist, Client upload the playlist to Device
+* if a video from Device is added to offline playlist, Client upload the playlist to Device
   * confirmation message
 
 ### 5. User should be able to see Device status -- Hypervsn tab
@@ -218,11 +218,15 @@
 
 
 ## Additional cases: 
-### Case 3: User change the password via Platform
+### Case 3: User is logged in but not connected to Device and no internet connection
+ * all from Case 1 are true except 
+ * in case User tries to add video from Cloud -- warning message that no internet connection
+
+### Case 4: User change the password via Platform
  * in this case if User is logged in to the app, Client should log out User
    * redirect User to the log in
 
-### Case 4: Client is connected to Device (but is not activated)
+### Case 5: Client is connected to Device (but is not activated)
 **Preconditions:**
 * User account is created
 * User set a password
@@ -230,9 +234,11 @@
 * Device is not activated
 
 * see Case 1 -- #2, #3, #4, #5 are true
-* for #2 -- Client informs User that Device should be activated  
+* for #2:
+-- Client informs User that Device should be activated 
+-- Client allows User go to Network Setup of Device Admin (web view) and activate Device
 
-### Case 5:  Client is connected to a device that are not associated with the User account
+### Case 6:  Client is connected to a device that are not associated with the User account
 **Preconditions:**
 * User account is created
 * User set a password
