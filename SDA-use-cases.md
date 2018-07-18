@@ -162,6 +162,7 @@
    * total duration
    * menu
 * Client allows to upload offline playlist to Device -- progress is displayed
+  * as soon as a playlist is uploaded it becomes active 
 * Client allows the following actions with a playlist in the list (via menu):
    * edit title
    * duplicate playlist
@@ -199,8 +200,7 @@
    * change the order of listed video
    * apply changes
    * discard changes -- confirmation message 
-* if a video from Device is added to offline playlist, Client upload the playlist to Device
-  * confirmation message
+* there is no ability to add a video from Device to the offline playlist
 
 ### 5. User should be able to see Device status -- Hypervsn tab
  * in this case Device status is connected -- serial number of Device
