@@ -31,6 +31,10 @@
 
 ![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/Cloud.png)
 
+* ability to play and download a video from Cloud to Client
+
+![](![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/PlayerOnCloud.png))
+
    * Client displays alert message if not enough space is available 
    * Client opens the list of video from Cloud (Cloud list) with ability to download one -- is marked by associated icon
    * Client displays progress of downloading video -- video is downloading even if the Cloud list is closed
@@ -45,6 +49,9 @@
 
 
 ### 3. User should be able to play selected video via player -- **Library tab**
+
+![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/PlayerPhone.png)
+
  * Client opens player when a video is selected
  * player includes:
    * ability to play/stop selected video
@@ -158,12 +165,18 @@
    * ability to upload and play selected video on Device for associated case
    * ability to chose where to play video -- player or Device
  * if video in status (1) is selected:
+
+![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/PlayerOnPhone.png)
+
    * player plays the video
    * ability to choose where to play video is disabled -- phone only is indicated 
    * next/previous controls allow to navigate only within video in status (1)&(3)
    * Client allows to upload video on Device
    * Client allows to upload and play on Device -- enable selection and indicate this state
  * if video in status (2) is selected:
+
+![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/PlayerOnHypervsn.png)
+
    * Device plays the video
    * ability to choose where to play video is disabled -- Device only is indicated 
    * player allows to control video playing on Device
