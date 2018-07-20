@@ -14,6 +14,9 @@
 
 ### 2. User should be able to collect video library -- **Library tab**
  * if no video are available Client displays associated info text
+
+![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/Empty%20list.png)
+
  * Client displays downloaded video via the list with:
    * preview video image
    * title
@@ -21,7 +24,13 @@
    * duration
    * icon -- indicates that a video on phone
    * [TBD: sorting]
+
+![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/Phone.png)
+
  * ability to download a video from Cloud to Client
+
+![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/Cloud.png)
+
    * Client displays alert message if not enough space is available 
    * Client opens the list of video from Cloud (Cloud list) with ability to download one -- is marked by associated icon
    * Client displays progress of downloading video -- video is downloading even if the Cloud list is closed
@@ -31,6 +40,9 @@
  * ability to delete a video from Client
    * one by one (swipe) or all at once (edit mode) 
  * [TBD: filters]
+
+![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/Edit%20mode.png)
+
 
 ### 3. User should be able to play selected video via player -- **Library tab**
  * Client opens player when a video is selected
@@ -122,8 +134,17 @@
    * Client allows to hide/show the search
  * ability to delete a video from Client
    * one by one (swipe) or all at once (edit mode) 
+
+![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/Edit.png)
+
+   * confirmation message for each status -- allow to select how to delete video depending on video location
+
+![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/ModalBoth%20Copy.png)
+![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/ModalBoth.png)
+
  * [TBD: filters]
  * in case User tries to add video from Cloud, Client warns User that no internet connection to perform the action 
+
 
 ### 2. User should be able to play selected video via player or Device  -- Library tab/player
  * Client opens player for any video status 
@@ -155,7 +176,10 @@
    * next/previous controls allow to navigate within video any status 
 
 ### 3. User should be able to work with playlists -- Playlists tab
- * in this case Device status is connected 
+ * in this case Device status is connected -- serial number of Device is displayed
+
+![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/Hypervsn.png)
+
  * Client displays the list of created playlists -- each playlist includes:
    * playlists that are on phone only are listed first -- offline playlists
    * default image -- indicates if a playlist is uploaded on Device or not 
