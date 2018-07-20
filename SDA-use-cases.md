@@ -238,6 +238,8 @@
 -- Client informs User that Device should be activated 
 -- Client allows User go to Network Setup of Device Admin (web view) and activate Device
 
+![](REQ4KinProd/Activate (Web view).png)
+
 ### Case 6:  Client is connected to a device that are not associated with the User account
 **Preconditions:**
 * User account is created
