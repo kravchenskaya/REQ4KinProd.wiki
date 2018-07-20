@@ -84,6 +84,8 @@
  * in this case Device status is not connected 
  * Client displays info text how to connect Device
 
+![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/Default.png)
+
 ### 6. User should be able to work with app and Device settings -- Settings icon
  * Client allows to log out
    * confirmation message
@@ -209,6 +211,11 @@
  * Client allows to set Device
    * Client opens Device diagnostic screen -- Device Admin service in web view
 
+![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/Main.png)
+![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/Diagnostic%20screen.png)
+![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/Info.png)
+
+
 ### 6. User should be able to work with available settings -- Settings icon
  * Client allows to log out
    * confirmation message
@@ -238,7 +245,7 @@
 -- Client informs User that Device should be activated 
 -- Client allows User go to Network Setup of Device Admin (web view) and activate Device
 
-![](REQ4KinProd/Activate (Web view).png)
+![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/Not%20activated.png)
 
 ### Case 6:  Client is connected to a device that are not associated with the User account
 **Preconditions:**
@@ -249,4 +256,15 @@
 * see Case 1 -- #2, #3, #4, #5 are true
 * for #2 -- Client informs User that there is no permission to work with this device
 
- 
+![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/No%20permission.png)
+
+### Case 7:  Client is connected to some local network 
+**Preconditions:**
+* User account is created
+* User set a password
+* User is logged in to Client
+
+* see Case 1 -- #2, #3, #4, #5 are true
+* for #2 -- Client informs User that device is not found
+
+![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/Not%20found.png)
