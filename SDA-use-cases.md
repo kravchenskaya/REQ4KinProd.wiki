@@ -209,7 +209,7 @@
  * in this case Device status is connected -- serial number of Device is displayed
  * if no playlists are available Client displays associated info text
 
-![]([]!(https://github.com/kravchenskaya/REQ4KinProd/blob/master/Empty.png))
+[]!(https://github.com/kravchenskaya/REQ4KinProd/blob/master/Empty.png)
 
  * Client displays the list of created playlists -- each playlist includes:
    * playlists that are on phone only are listed first -- offline playlists
@@ -220,24 +220,25 @@
    * menu
 * Client allows to upload offline playlist to Device -- confirmation message is displayed
 
-![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/HypervsnUploadingConfirm.png)
+[]!(https://github.com/kravchenskaya/REQ4KinProd/blob/master/HypervsnUploadingConfirm.png)
 
   * as soon as a playlist is uploaded it becomes active 
   * upload playlists are stored on Device only
 * Client allows the following actions with a playlist in the list (via menu):
 
-![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/Menu.png)
+[]!(https://github.com/kravchenskaya/REQ4KinProd/blob/master/Menu.png)
 
    * edit title
    * duplicate playlist
    * delete playlist -- confirmation
 
-![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/MenuDeletePlaylist.png)
+[]!(https://github.com/kravchenskaya/REQ4KinProd/blob/master/MenuDeletePlaylist.png)
 
    * close menu
  * Client allows to play/stop selected playlist by control associated with the playlist -- tap on image
    * Client indicates if the playlist is playing 
  * Client allows to create a new playlist 
+
 []!(https://github.com/kravchenskaya/REQ4KinProd/blob/master/CreatePlaylist.png)
 
    * allows to enter title of the playlist
@@ -267,7 +268,7 @@
    * number of added videos and total duration 
    * menu for video -- summary, delete, duplicate, repeat
   
-   ![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/FileMenu.png)  
+   []!(https://github.com/kravchenskaya/REQ4KinProd/blob/master/FileMenu.png)  
 
    * number of repetition and total duration (if it was added)
    * video that is on phone only is marked -- for offline playlist
@@ -287,9 +288,9 @@
  * Client allows to set Device
    * Client opens Device diagnostic screen -- Device Admin service in web view
 
-![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/Main.png)
-![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/Diagnostic%20screen.png)
-![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/Info.png)
+[]!(https://github.com/kravchenskaya/REQ4KinProd/blob/master/Main.png)
+[]!(https://github.com/kravchenskaya/REQ4KinProd/blob/master/Diagnostic%20screen.png)
+[]!(https://github.com/kravchenskaya/REQ4KinProd/blob/master/Info.png)
 
 
 ### 6. User should be able to work with available settings -- Settings icon
