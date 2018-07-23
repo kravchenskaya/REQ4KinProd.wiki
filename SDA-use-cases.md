@@ -60,7 +60,11 @@
    * ability to be closed 
 
 ### 4. User should be able to work with playlists -- **Playlists tab**
+ * if no playlists are available Client displays associated info text
  * Client displays created offline playlists -- each playlist includes:
+
+[]!(https://github.com/kravchenskaya/REQ4KinProd/blob/master/Main.png)
+
    * default image -- indicates that a playlist on phone only 
    * title
    * amount of included files/video
@@ -69,9 +73,12 @@
  * Client allows the following actions with a playlist (via menu):
    * edit title
    * duplicate playlist
-   * delete playlist
+   * delete playlist -- confirmation message
    * close menu
  * Client allows to create a new playlist 
+
+[]!(https://github.com/kravchenskaya/REQ4KinProd/blob/master/CreatePlaylistPhone.png)
+
    * allows to enter title of the playlist
    * displays number of added videos
    * displays total duration 
@@ -88,7 +95,10 @@
  * open playlist includes: 
    * title 
    * number of added videos and total duration 
-   * menu for video -- delete, duplicate, repeat
+   * menu for video -- summary, delete, duplicate, repeat
+
+   ![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/FileMenu.png)
+
    * number of repetition and total duration (if it was added)
    * video that is on phone only is marked 
    * ability to add video -- _see above about adding video to the playlist_
@@ -111,6 +121,9 @@
  * Client allows to check phone memory status
  * Client allows to read about the app
 
+[]!(https://github.com/kravchenskaya/REQ4KinProd/blob/master/Info.png)
+
+
 ## Case 2: Client is connected to Device 
 ### Preconditions:
 * User account is created
@@ -120,6 +133,10 @@
 * Client opens Hypervsn tab when User is back to the app
 
 ### 1. User should be able to see the library -- Library tab
+ * in this case Device status is connected -- serial number of Device is displayed
+
+![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/Hypervsn.png)
+
  * if no video are available Client displays associated info text
  * Client displays the following videos:
    * downloaded to phone only (1)
@@ -190,8 +207,9 @@
 
 ### 3. User should be able to work with playlists -- Playlists tab
  * in this case Device status is connected -- serial number of Device is displayed
+ * if no playlists are available Client displays associated info text
 
-![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/Hypervsn.png)
+![]([]!(https://github.com/kravchenskaya/REQ4KinProd/blob/master/Empty.png))
 
  * Client displays the list of created playlists -- each playlist includes:
    * playlists that are on phone only are listed first -- offline playlists
@@ -200,23 +218,41 @@
    * amount of included files/video
    * total duration
    * menu
-* Client allows to upload offline playlist to Device -- progress is displayed
+* Client allows to upload offline playlist to Device -- confirmation message is displayed
+
+![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/HypervsnUploadingConfirm.png)
+
   * as soon as a playlist is uploaded it becomes active 
+  * upload playlists are stored on Device only
 * Client allows the following actions with a playlist in the list (via menu):
+
+![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/Menu.png)
+
    * edit title
    * duplicate playlist
-   * delete playlist
+   * delete playlist -- confirmation
+
+![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/MenuDeletePlaylist.png)
+
    * close menu
  * Client allows to play/stop selected playlist by control associated with the playlist -- tap on image
    * Client indicates if the playlist is playing 
  * Client allows to create a new playlist 
+[]!(https://github.com/kravchenskaya/REQ4KinProd/blob/master/CreatePlaylist.png)
+
    * allows to enter title of the playlist
    * displays number of added videos
    * displays total duration 
    * allows to save the playlist or cancel 
    * allows to add videos from the library
  * in case adding videos to the playlist, Client opens the library list where
+
+[]!(https://github.com/kravchenskaya/REQ4KinProd/blob/master/CreatePlaylistAddVideos.png)
+
    * video that are stored on phone only are marked 
+
+[]!(https://github.com/kravchenskaya/REQ4KinProd/blob/master/CreatePlaylistAddVideosPhoneOnly.png)
+
    * ability to add video -- progress when adding 
    * search
    * ability to add selected video
@@ -229,7 +265,10 @@
  * created playlist includes:
    * title 
    * number of added videos and total duration 
-   * menu for video -- delete, duplicate, repeat
+   * menu for video -- summary, delete, duplicate, repeat
+  
+   ![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/FileMenu.png)  
+
    * number of repetition and total duration (if it was added)
    * video that is on phone only is marked -- for offline playlist
    * ability to add video -- _see above about adding video to the playlist_
@@ -259,6 +298,8 @@
  * Client allows to check phone memory status
  * Client allows to check external memory card if exists
  * Client allows to read about the app
+
+[]!(https://github.com/kravchenskaya/REQ4KinProd/blob/master/Info.png)
 
 
 ## Additional cases: 
