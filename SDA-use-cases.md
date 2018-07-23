@@ -221,6 +221,8 @@
 * Client allows to upload offline playlist to Device -- confirmation message is displayed
 
 ![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/HypervsnUploadingConfirm.png)
+  * uploading progress is displayed
+![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/Uploading.png)
 
   * as soon as a playlist is uploaded it becomes active 
   * upload playlists are stored on Device only
@@ -229,6 +231,9 @@
 ![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/Menu.png)
 
    * edit title
+
+![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/Rename.png)
+
    * duplicate playlist
    * delete playlist -- confirmation
 
@@ -300,7 +305,7 @@
  * Client allows to check external memory card if exists
  * Client allows to read about the app
 
-[]!(https://github.com/kravchenskaya/REQ4KinProd/blob/master/Info.png)
+![](https://github.com/kravchenskaya/REQ4KinProd/blob/master/Info.png)
 
 
 ## Additional cases: 
