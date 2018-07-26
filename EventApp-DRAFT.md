@@ -1,0 +1,50 @@
+### LOG IN
+
+### ACTIVATION
+
+Activation process via the app should include the following cases:
+
+All devices should be in hotspot mode.
+
+User should be able to: 
+* enter local network details and save it -- ability to edit 
+* have access to all devices -- see the list of devices 
+* connect to each device one by one
+* when a device is connected -- provide the network settings and activate
+* see error messages in case invalid connection or activation
+
+
+### WALL SETUP
+
+**Precondition: ** devices should be connected to the User local network and activated
+
+Wall setup process via the app should allow User to perform the following actions:
+
+* see all default wall layouts that are available within the app
+* select a wall layout to start wall setup
+* add a particular configuration to the selected layout 
+ -- enter the following parameters: height (H), length (L), offset (+/-X)
+* see serial numbers of installed devices -- on the real wall
+ -- if the wall is connected to the box, devices could be in any mode 
+ -- the box allows to manage devices -- call to display serial #, calibrate
+* add serial numbers of installed devices to match the real wall with the configuration
+* calibrate device in the wall
+* save created wall configuration -- User Walls
+
+* see all previously saved wall configurations within User Walls
+* select any for edit
+* edit layout by adding/deleting rows/columns 
+_ -- the app does not allows to more than 28 devices in the layout -- info text?_
+* edit configuration 
+
+User should be able to edit prevously saved wall configuration:
+
+* 
+
+
+
+
+
+### PREPARE CONTENT
+
+
