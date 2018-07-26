@@ -1,8 +1,7 @@
 ### LOG IN
 
 ### ACTIVATION
-
-*Precondition:* 
+**Precondition:**
 * if no box -- all devices should be in hotspot mode
 * if wall connected to the box -- any mode
 
@@ -35,7 +34,7 @@ Wall setup(wall template creation) process via the app should allow User to perf
 * select any for edit
 * edit name of template
 * edit layout by adding/deleting rows/columns 
- -- the app does not allows to more than 28 devices in the layout -- _info text?_
+ *-- the app does not allows to more than 28 devices in the layout -- info text?*
 * edit configuration 
 * edit serial numbers/add new
 * save or discard changes -- confirmation message
