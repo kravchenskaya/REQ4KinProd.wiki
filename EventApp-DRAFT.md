@@ -1,7 +1,22 @@
 ### LOG IN
 
+**Preconditions:**
+* User account is created
+* User set a password -- User has credentials to log in to the system
+
 User should be able to:
-* 
+* log in to the account via available credentials
+* see validation errors in case invalid credentials
+* have abilityt to reset password
+ -- ability to enter email associated with account
+ -- ability to receive the link to reset password by email
+ -- ability to set a new password
+
+**Precondition:**
+* User does not have account
+
+* The app should display associted instructions.
+
 
 ### ACTIVATION
 **Precondition:**
@@ -48,4 +63,3 @@ Wall setup(wall template creation) process via the app should allow User to perf
 
 
 ### PREPARE CONTENT
-
