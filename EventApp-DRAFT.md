@@ -12,10 +12,7 @@ User should be able to:
  -- ability to receive the link to reset password by email
  -- ability to set a new password
 
-**Precondition:**
-* User does not have account
-
-* The app should display associted instructions.
+If User does not have account -- the app should display associted instructions.
 
 
 ### ACTIVATION
