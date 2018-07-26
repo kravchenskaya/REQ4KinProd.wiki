@@ -15,7 +15,7 @@ Activation process via the app should allow User to perform the following action
 
 ### WALL SETUP
 
-**Precondition: ** devices should be connected to the User local network and activated
+**Precondition:** devices should be connected to the User local network and activated
 
 Wall setup(wall template creation) process via the app should allow User to perform the following actions:
 
