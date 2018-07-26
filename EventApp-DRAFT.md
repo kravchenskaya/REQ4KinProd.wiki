@@ -1,5 +1,8 @@
 ### LOG IN
 
+User should be able to:
+* 
+
 ### ACTIVATION
 **Precondition:**
 * if no box -- all devices should be in hotspot mode
