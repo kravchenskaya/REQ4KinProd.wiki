@@ -30,6 +30,8 @@ Activation process via the app should allow User to perform the following action
 
 ### WALL SETUP
 
+_Idea:_ user can start wall setup remoutly (add local network details, create draft template), save the progress and add other details (for ex., serial numbers) on the place.
+
 **Precondition:** devices should be connected to the User local network and activated
 
 Wall setup(wall template creation) process via the app should allow User to perform the following actions:
@@ -55,8 +57,8 @@ Wall setup(wall template creation) process via the app should allow User to perf
 * save or discard changes -- confirmation message
  
 
-
-
-
-
 ### PREPARE CONTENT
+
+_Idea:_ video is cut for the selected wall template. In case User wants to cut a video in quality that is low for the selected wall, the app should inform User about this. It should be done only under User responsibility.
+
+Wall setup(wall template creation) process via the app should allow User to perform the following actions:
