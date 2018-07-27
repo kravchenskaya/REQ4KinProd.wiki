@@ -69,4 +69,19 @@ ________________________________________________________________________________
 **Idea:** video is cut for the selected wall template. In case User wants to cut a video in quality that is low for the selected wall, the app should inform User about this. It should be done only under User responsibility.
 
 Prepare content process via the app should allow User to perform the following actions:
+* ability to select a video from Cloud
+* ability to select wall template for this video
+* ability to download this video that is cut for the selected wall template
+ -- if video is already cut, download process starts automatically
+ -- if not, the app should ask User to wait [TBD] until the download process starts
+ -- if selected video is the quality that doesnt fit the selected wall, User should be warn by the app about this
+* ability to see download status and occured errors(see below) 
+* ability to see downloaded video in the local library -- User Library
+
+
+_Possible errors:_ [TBD]
+
+* connection is lost
+* device does not respond
+
 
