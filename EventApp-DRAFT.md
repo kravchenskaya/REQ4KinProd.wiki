@@ -72,7 +72,7 @@ User should be able to setup the wall via the app. This case should include:
 * see all previously saved wall templates within User Walls
 * see setup status -- if the setup is finnished or not
 * see if all devices are connected or not 
-* see if all devices are activated or not 
+* see if all devices are activated or not -- **[TBD]**
 * see if a valid license is associated with the wall
 * select a template for edit 
 * edit name of template
