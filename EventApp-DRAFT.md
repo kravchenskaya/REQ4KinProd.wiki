@@ -52,6 +52,8 @@ Wall setup(wall template creation) process via the app should allow User to perf
 * calibrate device in the wall
 * save created wall tempate -- User Walls
 
+_______________________________________________________________________________________
+
 * see all previously saved wall templates within User Walls
 * select any for edit
 * edit name of template
@@ -66,4 +68,5 @@ Wall setup(wall template creation) process via the app should allow User to perf
 
 **Idea:** video is cut for the selected wall template. In case User wants to cut a video in quality that is low for the selected wall, the app should inform User about this. It should be done only under User responsibility.
 
-Wall setup(wall template creation) process via the app should allow User to perform the following actions:
+Prepare content process via the app should allow User to perform the following actions:
+
