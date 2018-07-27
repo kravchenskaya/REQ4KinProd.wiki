@@ -1,6 +1,8 @@
+[Story Map](https://www.figma.com/file/WuwR3bt8C50UJ4dtiKTmUYMd/EventApp?node-id=47%3A7)
+
 ### LOG IN
 
-**Preconditions:**
+_Preconditions:_
 * User account is created
 * User set a password -- User has credentials to log in to the system
 
@@ -16,7 +18,10 @@ If User does not have account -- the app should display associted instructions.
 
 
 ### ACTIVATION
-**Precondition:**
+
+**Idea**: allow User to enter details of his local network and save it remotly. Connect the wall to the network on the place via the app or connect the box (with devices) via the app.
+
+_Precondition:_
 * if no box -- all devices should be in hotspot mode
 * if wall connected to the box -- any mode
 
@@ -30,9 +35,9 @@ Activation process via the app should allow User to perform the following action
 
 ### WALL SETUP
 
-_Idea:_ user can start wall setup remoutly (add local network details, create draft template), save the progress and add other details (for ex., serial numbers) on the place.
+**Idea:** user can start wall setup remoutly (add local network details, create draft template), save the progress and add other details (for ex., serial numbers) on the place.
 
-**Precondition:** devices should be connected to the User local network and activated
+_Precondition:_ devices should be connected to the User local network and activated
 
 Wall setup(wall template creation) process via the app should allow User to perform the following actions:
 
@@ -59,6 +64,6 @@ Wall setup(wall template creation) process via the app should allow User to perf
 
 ### PREPARE CONTENT
 
-_Idea:_ video is cut for the selected wall template. In case User wants to cut a video in quality that is low for the selected wall, the app should inform User about this. It should be done only under User responsibility.
+**Idea:** video is cut for the selected wall template. In case User wants to cut a video in quality that is low for the selected wall, the app should inform User about this. It should be done only under User responsibility.
 
 Wall setup(wall template creation) process via the app should allow User to perform the following actions:
