@@ -1,9 +1,16 @@
 [Story Map](https://www.figma.com/file/WuwR3bt8C50UJ4dtiKTmUYMd/EventApp?node-id=47%3A7)
 
-TBD:
+**TBD:**
 * errors
 * walls section name
 * library name
+* <=28 devices
+* if video is downloaded partially
+* ability to delete video from Cloud
+* configuration parameters? frequently used
+
+
+***
 
 ### LOG IN
 
@@ -52,28 +59,33 @@ Wall setup(wall template creation) process via the app should allow User to perf
 
 * see all default wall layouts that are available within the app
 * select a wall layout to start wall setup
-* add a particular configuration to the selected layout 
+* add a particular configuration to the selected layout -- advanced settings
  -- enter the following parameters: height (H), length (L), offset (+/-X)
 * see serial numbers of installed devices -- on the real wall
  -- if the wall is connected to the box, devices could be in any mode 
  -- the box allows to manage devices -- call to display serial #, calibrate
 * add serial numbers of installed devices to match the real wall with the configuration
+ -- the app should see all connected devices = get serial numbers
 * calibrate device in the wall
+* add the box in case the wall is connected to a box
 * save created wall tempate -- User Walls
+ -- User can save any step of wall setup
 
 ***
 
 * see all previously saved wall templates within User Walls
-* select any for edit
+* see setup status -- if the setup is finnished or not
+* see if all devices are connected or not 
+* select a template for edit 
 * edit name of template
 * edit layout by adding/deleting rows/columns 
- *-- the app does not allows to more than 28 devices in the layout -- info text?*
+ -- the app does not allow more than 28 devices in the layout -- **TBD**
 * edit configuration 
 * edit serial numbers/add new
 * save or discard changes -- confirmation message
  
 
-### PREPARE CONTENT
+### PREPARE CONTENT (Cloud)
 
 **Idea:** video is cut for the selected wall template. In case User wants to cut a video in quality that is low for the selected wall, the app should inform User about this. It should be done only under User responsibility.
 
@@ -84,15 +96,24 @@ Prepare content process via the app should allow User to perform the following a
 * ability to select wall template for this video
 * ability to download this video that is cut for the selected wall template
  -- if video is already cut, download process starts automatically
- -- if not, the app should ask User to wait [TBD] until the download process starts
+ -- if not, the app should ask User to wait until the video will be ready for download
+   -- as soon as the video is ready User should receive notification -- **TBD**
+   -- User should be able to see the progress/remain time -- **TBD**
  -- if selected video is the quality that doesnt fit the selected wall, User should be warn by the app about this
 * ability to see download status and occured errors(see below) 
+* if video is downloaded particaly
+ -- the app should display % of download in this case
+ -- the app should start download as soon as it will be possible and finish the download process
 * ability to see downloaded video in the local library -- User Library
+* ability to preview selected video
+* ability to delete selected video from Cloud -- confrimation message
 
 
-_Possible errors:_ [TBD]
+_Possible errors:_ -- **TBD**
 
 * connection is lost
 * device does not respond
+* % of downloaded video in case interruption of downloading
+
 
 
