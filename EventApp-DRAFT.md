@@ -20,9 +20,9 @@ User should be able to:
 * log in to the account via available credentials
 * see validation errors in case invalid credentials
 * have abilityt to reset password
- -- ability to enter email associated with account
- -- ability to receive the link to reset password by email
- -- ability to set a new password
+  * ability to enter email associated with account
+  * ability to receive the link to reset password by email
+  * ability to set a new password
 
 If User does not have account -- the app should display associted instructions.
 
@@ -37,7 +37,7 @@ _Precondition:_
 * if no box -- all devices should be in hotspot mode
 * if wall connected to the box -- any mode
 
-Activation process via the app should allow User to perform the following actions:
+User should be able to activate device via the app. This case should include: 
 * enter local network details and save it -- ability to edit 
 * have access to all devices -- see the list of devices 
 * connect to each device one by one
@@ -53,21 +53,21 @@ Activation process via the app should allow User to perform the following action
 
 _Precondition:_ devices should be connected to the User local network and activated
 
-Wall setup(wall template creation) process via the app should allow User to perform the following actions:
+User should be able to setup the wall via the app. This case should include: 
 
 * see all default wall layouts that are available within the app
 * select a wall layout to start wall setup
 * add a particular configuration to the selected layout -- advanced settings
- -- enter the following parameters: height (H), length (L), offset (+/-X)
+  * enter the following parameters: height (H), length (L), offset (+/-X)
 * see serial numbers of installed devices -- on the real wall
- -- if the wall is connected to the box, devices could be in any mode 
- -- the box allows to manage devices -- call to display serial #, calibrate
+  * if the wall is connected to the box, devices could be in any mode 
+  * the box allows to manage devices -- call to display serial #, calibrate
 * add serial numbers of installed devices to match the real wall with the configuration
- -- the app should see all connected devices = get serial numbers
+  * the app should see all connected devices = get serial numbers
 * calibrate device in the wall
 * add the box in case the wall is connected to a box
 * save created wall tempate -- User Walls
- -- User can save any step of wall setup
+  * User can save any step of wall setup
 
 ***
 
@@ -77,7 +77,7 @@ Wall setup(wall template creation) process via the app should allow User to perf
 * select a template for edit 
 * edit name of template
 * edit layout by adding/deleting rows/columns 
- -- the app does not allow more than 28 devices in the layout -- **TBD**
+  * the app does not allow more than 28 devices in the layout -- **TBD**
 * edit configuration 
 * edit serial numbers/add new
 * save or discard changes -- confirmation message
@@ -89,19 +89,19 @@ Wall setup(wall template creation) process via the app should allow User to perf
 
 ***
 
-Prepare content process via the app should allow User to perform the following actions:
+User should be able to prepare content the app. This case should include:
 * ability to select a video from Cloud
 * ability to select wall template for this video
-* ability to download this video that is cut for the selected wall template
- -- if video is already cut, download process starts automatically
- -- if not, the app should ask User to wait until the video will be ready for download
-   -- as soon as the video is ready User should receive notification -- **TBD**
-   -- User should be able to see the progress/remain time -- **TBD**
- -- if selected video is the quality that doesnt fit the selected wall, User should be warn by the app about this
+* ability to download selected video for the selected wall template
+* if video is cut for this wall, download process starts automatically
+* if not, the app should ask User to wait until the video will be ready for download
+  * as soon as the video is ready User should receive notification -- **TBD**
+  * User should be able to see the progress/remain time -- **TBD**
+* if selected video is low quality for the selected wall, User should be warned by the app about this
 * ability to see download status and occured errors(see below) 
 * if video is downloaded particaly
- -- the app should display % of download in this case
- -- the app should start download as soon as it will be possible and finish the download process
+  * the app should display % of download in this case
+  * the app should start download as soon as it will be possible and finish the download process
 * ability to see downloaded video in the local library -- User Library
 * ability to preview selected video
 * ability to delete selected video from Cloud -- confrimation message
