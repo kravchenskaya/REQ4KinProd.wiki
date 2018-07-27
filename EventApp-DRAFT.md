@@ -21,6 +21,8 @@ If User does not have account -- the app should display associted instructions.
 
 **Idea**: allow User to enter details of his local network and save it remotly. Connect the wall to the network on the place via the app or connect the box (with devices) via the app.
 
+***
+
 _Precondition:_
 * if no box -- all devices should be in hotspot mode
 * if wall connected to the box -- any mode
@@ -37,6 +39,8 @@ Activation process via the app should allow User to perform the following action
 
 **Idea:** user can start wall setup remoutly (add local network details, create draft template), save the progress and add other details (for ex., serial numbers) on the place.
 
+***
+
 _Precondition:_ devices should be connected to the User local network and activated
 
 Wall setup(wall template creation) process via the app should allow User to perform the following actions:
@@ -52,7 +56,7 @@ Wall setup(wall template creation) process via the app should allow User to perf
 * calibrate device in the wall
 * save created wall tempate -- User Walls
 
-_______________________________________________________________________________________
+***
 
 * see all previously saved wall templates within User Walls
 * select any for edit
@@ -67,6 +71,8 @@ ________________________________________________________________________________
 ### PREPARE CONTENT
 
 **Idea:** video is cut for the selected wall template. In case User wants to cut a video in quality that is low for the selected wall, the app should inform User about this. It should be done only under User responsibility.
+
+***
 
 Prepare content process via the app should allow User to perform the following actions:
 * ability to select a video from Cloud
