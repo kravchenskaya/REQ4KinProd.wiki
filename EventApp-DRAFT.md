@@ -2,8 +2,6 @@
 
 **TBD:**
 * errors
-* walls section name
-* library name
 * <=28 devices
 * if video is downloaded partially
 * ability to delete video from Cloud
