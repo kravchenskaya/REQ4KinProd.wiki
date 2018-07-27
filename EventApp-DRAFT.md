@@ -1,5 +1,10 @@
 [Story Map](https://www.figma.com/file/WuwR3bt8C50UJ4dtiKTmUYMd/EventApp?node-id=47%3A7)
 
+TBD:
+-errors
+-walls section name
+-library name
+
 ### LOG IN
 
 _Preconditions:_
