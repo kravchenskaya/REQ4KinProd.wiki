@@ -24,8 +24,8 @@ User should be able to:
   * ability to receive the link to reset password by email
   * ability to set a new password
 
-If User does not have account -- the app should display associted instructions.
-
+1) If User does not have account -- the app should display associted instructions.
+2) As soon as User is logged in, User is redirected to the User Walls page
 
 ### ACTIVATION
 
@@ -51,8 +51,6 @@ User should be able to activate device via the app. This case should include:
 
 ***
 
-_Precondition:_ devices should be connected to the User local network and activated
-
 User should be able to setup the wall via the app. This case should include: 
 
 * see all default wall layouts that are available within the app
@@ -69,11 +67,13 @@ User should be able to setup the wall via the app. This case should include:
 * save created wall tempate -- User Walls
   * User can save any step of wall setup
 
-***
+### USER WALLS
 
 * see all previously saved wall templates within User Walls
 * see setup status -- if the setup is finnished or not
 * see if all devices are connected or not 
+* see if all devices are activated or not 
+* see if a valid license is associated with the wall
 * select a template for edit 
 * edit name of template
 * edit layout by adding/deleting rows/columns 
@@ -112,6 +112,5 @@ _Possible errors:_ -- **TBD**
 * connection is lost
 * device does not respond
 * % of downloaded video in case interruption of downloading
-
 
 
