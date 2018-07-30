@@ -44,6 +44,7 @@ User should be able to activate device via the app. This case should include:
 * when a device is connected -- provide the network settings and activate
 * see error messages in case invalid connection or activation
 
+**TBD** -- UI -- where User starts activation
 
 ### WALL SETUP
 
@@ -71,8 +72,7 @@ User should be able to setup the wall via the app. This case should include:
 
 * see all previously saved wall templates within User Walls
 * see setup status -- if the setup is finnished or not
-* see if all devices are connected or not 
-* see if all devices are activated or not -- **[TBD]**
+* see devices/box status -- connected or not, activated or not -- **TBD**
 * see if a valid license is associated with the wall
 * select a template for edit 
 * edit name of template
@@ -89,7 +89,7 @@ User should be able to setup the wall via the app. This case should include:
 
 ***
 
-User should be able to prepare content the app. This case should include:
+User should be able to prepare content for the wall via the app. This case should include:
 * ability to select a video from Cloud
 * ability to select wall template for this video
 * ability to download selected video for the selected wall template
@@ -106,11 +106,25 @@ User should be able to prepare content the app. This case should include:
 * ability to preview selected video
 * ability to delete selected video from Cloud -- confrimation message
 
+### PLAYLISTS
+
+**Idea:** User does upload video to the wall via playlists that could be managed by the app. Additionaly User can prepare specific playlists for SD. It should be done by the app as well. 
+
+***
+
+User should be able to create playlists for a wall via the app. This case should include:
+
+* ability to see all playlists for the selected wall template
+* ability to create a new playlist
+* ability to add files from local User Library 
+
+
+
+### LOCAL LIBRARY
+### ALL DEVICES
 
 _Possible errors:_ -- **TBD**
 
 * connection is lost
 * device does not respond
 * % of downloaded video in case interruption of downloading
-
-
