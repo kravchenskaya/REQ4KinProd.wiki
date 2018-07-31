@@ -2,9 +2,9 @@
 
 **TBD:**
 * errors
-* ability to delete video from Cloud
 * configuration parameters? frequently used
-
+* direct download video from Cloud to the wall
+* activation via the app -- confirm the flow
 
 ***
 
