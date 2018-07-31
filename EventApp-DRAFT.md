@@ -2,8 +2,6 @@
 
 **TBD:**
 * errors
-* <=28 devices
-* if video is downloaded partially
 * ability to delete video from Cloud
 * configuration parameters? frequently used
 
@@ -76,8 +74,7 @@ User should be able to setup the wall via the app. This case should include:
 * see if a valid license is associated with the wall
 * select a template for edit 
 * edit name of template
-* edit layout by adding/deleting rows/columns 
-  * the app does not allow more than 28 devices in the layout -- **TBD**
+* edit layout
 * edit configuration 
 * edit serial numbers/add new
 * save or discard changes -- confirmation message
@@ -99,7 +96,7 @@ User should be able to prepare content for the wall via the app. This case shoul
   * User should be able to see the progress/remain time -- **TBD**
 * if selected video is low quality for the selected wall, User should be warned by the app about this
 * ability to see download status and occured errors(see below) 
-* if video is downloaded particaly
+* if video is downloaded partially 
   * the app should display % of download in this case
   * the app should start download as soon as it will be possible and finish the download process
 * ability to see downloaded video in the local library -- User Library
